@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BabyMode | Privacy Policy / Politica de Privacidad</title>
-  <meta name="description" content="BabyMode privacy policy in Spanish and English for Google Play compliance.">
+  <meta name="description" content="BabyMode privacy policy in Spanish and English for Google Play compliance: local settings, optional anonymous parent-side analytics (PostHog), no data about children.">
   <style>
     :root {
       --bg: #0d1117;
@@ -102,7 +102,7 @@
       <div class="meta">
         <div><strong>Desarrollador:</strong> Heber Uriegas</div>
         <div><strong>Correo de contacto:</strong> <a href="mailto:mail@heberuriegas.com">mail@heberuriegas.com</a></div>
-        <div><strong>Ultima actualizacion:</strong> 15 de abril de 2026</div>
+        <div><strong>Ultima actualizacion:</strong> 26 de diciembre de 2026</div>
       </div>
 
       <p>
@@ -110,8 +110,20 @@
         BabyMode esta enfocada en una experiencia de navegacion controlada para familias.
       </p>
 
-      <h2>1. Informacion que procesamos</h2>
-      <p>BabyMode procesa principalmente configuraciones locales en el dispositivo. Por ejemplo:</p>
+      <h2>1. Informacion que recopilamos y procesamos</h2>
+      <p>
+        <strong>BabyMode no recopila datos personales y nunca recopila datos sobre tu hijo.</strong>
+        Si tu (mamá o papá) lo aceptas en la app, BabyMode envia eventos de uso anonimos del area de papás a nuestro
+        proveedor de analitica (PostHog): cuando la app se abre por primera vez (y si es una instalacion nueva o una
+        actualizacion), cuando se completa la configuracion (y si quedo activo el bloqueo del modo niño), cuando se
+        aprueba el primer video (y si vino de la lista inicial, de un enlace o de compartir) y cuando se inicia el
+        modo niño. Cada evento lleva la version de la app y un identificador aleatorio creado en tu dispositivo.
+        No enviamos que videos apruebas, nada de lo que pasa en el modo niño, tu PIN, tu ubicacion ni ningun
+        identificador del dispositivo. Puedes desactivarlo en cualquier momento en los ajustes de papás; al
+        desactivarlo se detiene todo envio y se borra el identificador aleatorio de tu dispositivo. Si no aceptas,
+        la app funciona igual.
+      </p>
+      <p>Ademas, BabyMode procesa configuraciones locales en el dispositivo. Por ejemplo:</p>
       <ul>
         <li>PIN de acceso parental.</li>
         <li>Sitios permitidos (whitelist) y preferencias de navegacion.</li>
@@ -148,6 +160,8 @@
         <li>Operar funciones principales de BabyMode (control parental, navegacion permitida y experiencia de uso).</li>
         <li>Guardar preferencias del usuario en el dispositivo.</li>
         <li>Permitir guardar y abrir enlaces seleccionados por el usuario.</li>
+        <li>Solo si lo aceptas: medir de forma anonima si la configuracion y la aprobacion del primer video funcionan
+          para nuevos papás, y asi mejorar la app.</li>
       </ul>
 
       <h2>5. Comparticion y venta de datos</h2>
@@ -156,6 +170,10 @@
       </p>
       <p>
         El desarrollador de BabyMode no comparte datos personales con terceros para publicidad conductual.
+      </p>
+      <p>
+        Los eventos anonimos de uso (seccion 1) los procesa PostHog como proveedor de servicio por cuenta del
+        desarrollador, solo para analitica. No se usan para publicidad y no se comparten con otros terceros.
       </p>
 
       <h2>6. Suscripciones y pagos (si se habilitan en el futuro)</h2>
@@ -192,17 +210,26 @@
         <li>Desinstalando la aplicacion.</li>
         <li>Borrando datos de la app desde ajustes del dispositivo Android.</li>
       </ul>
+      <p>
+        Para la analitica anonima: desactivarla en los ajustes de papás detiene todo envio y borra el identificador
+        aleatorio del dispositivo. Como no hay cuentas y el identificador es aleatorio, los eventos ya enviados no
+        se pueden relacionar contigo.
+      </p>
 
       <h2>9. Menores de edad</h2>
       <p>
         BabyMode esta orientada a uso familiar con supervision parental. No esta diseñada para que menores
         proporcionen datos personales de forma independiente al desarrollador.
       </p>
+      <p>
+        BabyMode no recopila datos de los niños. Nada de lo que pasa en el modo niño (que se ve, cuanto tiempo o
+        como se sale) se envia; la analitica opcional solo describe acciones de mamá o papá en el area de papás.
+      </p>
 
       <h2>10. Seguridad</h2>
       <p>
-        Se aplican medidas razonables para proteger la configuracion local de la app. Sin embargo, ningun sistema
-        es 100% infalible.
+        Se aplican medidas razonables para proteger la configuracion local de la app. Los eventos de analitica se
+        envian cifrados (HTTPS). Sin embargo, ningun sistema es 100% infalible.
       </p>
 
       <h2>11. Cambios a esta politica</h2>
@@ -228,7 +255,7 @@
       <div class="meta">
         <div><strong>Developer:</strong> Heber Uriegas</div>
         <div><strong>Contact email:</strong> <a href="mailto:mail@heberuriegas.com">mail@heberuriegas.com</a></div>
-        <div><strong>Last updated:</strong> April 15, 2026</div>
+        <div><strong>Last updated:</strong> December 26, 2026</div>
       </div>
 
       <p>
@@ -236,8 +263,19 @@
         BabyMode is focused on a controlled browsing experience for families.
       </p>
 
-      <h2>1. Information we process</h2>
-      <p>BabyMode mainly processes local settings on the device, for example:</p>
+      <h2>1. Information we collect and process</h2>
+      <p>
+        <strong>BabyMode does not collect personal data and never collects data about your child.</strong>
+        If you (the parent) agree in the app, BabyMode sends anonymous usage events from the parent area to our
+        analytics provider (PostHog): when the app is first opened (and whether it is a new install or an update),
+        when setup is completed (and whether the child-mode lock was left on), when the first video is approved
+        (and whether it came from the starter list, a link or sharing) and when child mode is started. Each event
+        carries the app version and a random ID created on your device. We do not send which videos you approve,
+        anything that happens in child mode, your PIN, your location or any device identifier. You can turn this
+        off at any time in the parent settings; turning it off stops all sending and deletes the random ID from
+        your device. If you decline, the app works the same.
+      </p>
+      <p>BabyMode also processes local settings on the device, for example:</p>
       <ul>
         <li>Parental access PIN.</li>
         <li>Allowed websites (whitelist) and browsing preferences.</li>
@@ -274,6 +312,8 @@
         <li>To operate BabyMode core features (parental controls, allowed browsing, and user experience).</li>
         <li>To store user preferences on-device.</li>
         <li>To allow users to save and open selected links.</li>
+        <li>Only if you agree: to measure anonymously whether setup and the first video approval work for new
+          parents, so we can improve the app.</li>
       </ul>
 
       <h2>5. Data sharing and data selling</h2>
@@ -282,6 +322,10 @@
       </p>
       <p>
         The BabyMode developer does not share users' personal data with third parties for behavioral advertising.
+      </p>
+      <p>
+        The anonymous usage events (section 1) are processed by PostHog as a service provider on the developer's
+        behalf, for analytics only. They are not used for advertising and are not shared with other third parties.
       </p>
 
       <h2>6. Subscriptions and payments (if enabled in the future)</h2>
@@ -317,17 +361,27 @@
         <li>Uninstalling the app.</li>
         <li>Clearing app data from Android system settings.</li>
       </ul>
+      <p>
+        For the anonymous analytics: turning it off in the parent settings stops all sending and deletes the random
+        ID from the device. Because there are no accounts and the ID is random, events already sent cannot be linked
+        to you.
+      </p>
 
       <h2>9. Children</h2>
       <p>
         BabyMode is intended for family use with parental supervision. It is not designed for children
         to independently provide personal data to the developer.
       </p>
+      <p>
+        BabyMode does not collect any data from children. Nothing that happens in child mode (what is watched, for
+        how long or how it is exited) is sent; the optional analytics only describe the parent's actions in the
+        parent area.
+      </p>
 
       <h2>10. Security</h2>
       <p>
-        Reasonable measures are applied to protect app local configuration. However, no system
-        can be guaranteed as 100% secure.
+        Reasonable measures are applied to protect app local configuration. Analytics events are sent encrypted
+        (HTTPS). However, no system can be guaranteed as 100% secure.
       </p>
 
       <h2>11. Changes to this policy</h2>
